@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Finance Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h1>Finance Pro</h1>
+
+</div>
+
+<div class="usuario">
+
+<span>Bem-vindo!</span>
+
+</div>
+
+</header>
+
+<main class="dashboard">
+
+<section class="cards">
+
+<div class="card entrada">
+
+<div class="icone">
+<i class="fa-solid fa-arrow-trend-up"></i>
+</div>
+
+<div>
+
+<p>Entradas</p>
+
+<h2 id="totalEntradas">
+R$ 0,00
+</h2>
+
+</div>
+
+</div>
+
+<div class="card saida">
+
+<div class="icone">
+<i class="fa-solid fa-arrow-trend-down"></i>
+</div>
+
+<div>
+
+<p>Saídas</p>
+
+<h2 id="totalSaidas">
+R$ 0,00
+</h2>
+
+</div>
+
+</div>
+
+<div class="card saldo">
+
+<div class="icone">
+<i class="fa-solid fa-wallet"></i>
+</div>
+
+<div>
+
+<p>Saldo</p>
+
+<h2 id="saldoTotal">
+R$ 0,00
+</h2>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="conteudo">
+
+<div class="formulario">
+
+<h2>
+
+<i class="fa-solid fa-plus"></i>
+
+Novo Lançamento
+
+</h2>
+
+<select id="tipo">
+
+<option value="entrada">Entrada</option>
+
+<option value="saida">Saída</option>
+
+</select>
+
+<input
+type="number"
+id="valor"
+placeholder="Valor">
+
+<input
+type="text"
+id="descricao"
+placeholder="Descrição">
+
+<input
+type="date"
+id="data">
+
+<button onclick="adicionarLancamento()">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Salvar Lançamento
+
+</button>
+
+</div>
+
+<div class="grafico">
+
+<h2>
+
+Resumo Financeiro
+
+</h2>
+
+<canvas id="graficoFinanceiro"></canvas>
+
+</div>
+
+</section>
+
+<section class="historico">
+
+<div class="titulo">
+
+<h2>
+
+Histórico
+
+</h2>
+
+<input
+type="text"
+placeholder="Pesquisar..."
+id="pesquisa">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Data</th>
+
+<th>Tipo</th>
+
+<th>Descrição</th>
+
+<th>Valor</th>
+
+<th>Ações</th>
+
+</tr>
+
+</thead>
+
+<tbody id="listaLancamentos">
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,408 @@
+/* ===========================
+   FINANCE PRO - ESTILO
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#edf2f7,#d9e8f5);
+
+    color:#1e293b;
+
+    min-height:100vh;
+
+}
+
+header{
+
+    width:100%;
+
+    background:linear-gradient(90deg,#0f8b4c,#16a34a);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.logo i{
+
+    font-size:30px;
+
+}
+
+.logo h1{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.usuario{
+
+    font-weight:600;
+
+}
+
+.dashboard{
+
+    width:95%;
+
+    max-width:1400px;
+
+    margin:35px auto;
+
+}
+
+/* ===========================
+CARDS
+=========================== */
+
+.cards{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.card{
+
+    flex:1;
+
+    min-width:250px;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 40px rgba(0,0,0,.15);
+
+}
+
+.icone{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:28px;
+
+}
+
+.entrada .icone{
+
+    background:#22c55e;
+
+}
+
+.saida .icone{
+
+    background:#ef4444;
+
+}
+
+.saldo .icone{
+
+    background:#3b82f6;
+
+}
+
+.card p{
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+.card h2{
+
+    margin-top:5px;
+
+    font-size:34px;
+
+}
+
+/* ===========================
+CONTEÚDO
+=========================== */
+
+.conteudo{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+    margin-bottom:30px;
+
+}
+
+.formulario,
+.grafico{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.formulario h2,
+.grafico h2{
+
+    margin-bottom:25px;
+
+}
+
+.formulario input,
+.formulario select{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:2px solid #e2e8f0;
+
+    margin-bottom:15px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.formulario input:focus,
+.formulario select:focus{
+
+    outline:none;
+
+    border-color:#16a34a;
+
+    box-shadow:0 0 0 5px rgba(22,163,74,.15);
+
+}
+
+.formulario button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:linear-gradient(90deg,#16a34a,#22c55e);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.formulario button:hover{
+
+    transform:scale(1.02);
+
+    box-shadow:0 15px 30px rgba(22,163,74,.35);
+
+}
+
+/* ===========================
+HISTÓRICO
+=========================== */
+
+.historico{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.titulo{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.titulo input{
+
+    width:260px;
+
+    padding:12px;
+
+    border:2px solid #e2e8f0;
+
+    border-radius:10px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #eee;
+
+}
+
+tr:nth-child(even){
+
+    background:#f8fafc;
+
+}
+
+.excluir{
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+.excluir:hover{
+
+    background:#dc2626;
+
+}
+
+/* ===========================
+RESPONSIVO
+=========================== */
+
+@media(max-width:900px){
+
+.conteudo{
+
+grid-template-columns:1fr;
+
+}
+
+header{
+
+padding:20px;
+
+flex-direction:column;
+
+gap:10px;
+
+}
+
+.cards{
+
+flex-direction:column;
+
+}
+
+}
